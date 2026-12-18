@@ -1,5 +1,8 @@
 # AMBA APB3 UART Controller IP Core (Verilog RTL)
 
+[![APB3 UART Simulation CI](https://github.com/Ishaanmittal09/apb-uart-ip/actions/workflows/ci.yml/badge.svg)](https://github.com/Ishaanmittal09/apb-uart-ip/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A **synthesizable AMBA APB3 UART peripheral IP core** with parameterized TX/RX FIFOs, 16× oversampling baud-rate generation, 2-FF input synchronization, configurable framing (8N1 / 8E1 / 8O1 / 8N2), internal loopback BIST mode, sticky error flags, and maskable interrupts.
 
 ---
@@ -92,3 +95,9 @@ make wave
 # Clean build artifacts
 make clean
 ```
+
+---
+
+## License
+
+Licensed under the [MIT License](LICENSE).
